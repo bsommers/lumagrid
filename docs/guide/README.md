@@ -19,7 +19,8 @@ The guide takes you from installing the library to writing your own chart plugin
 5. [Network graphs](./network-graphs.md): `toGraph`, `graphThemeAdapter` and the Reagraph and react-force-graph plugins.
 6. [3D graphs with React Three Fiber](./r3f.md): the `lumagrid/r3f` toolkit and a worked scene.
 7. [Bring your own engine](./bring-your-own-engine.md): write a plugin for a new engine from scratch and prove it with the `lumagrid/testing` conformance kit.
-8. [Troubleshooting](./troubleshooting.md): symptoms, causes and fixes for the problems readers hit most.
+8. [Mounting a widget from plain HTML](./browser-mount.md): `mountWidget` from `lumagrid/browser`, for pages that load Lumagrid as a script module and never write React.
+9. [Troubleshooting](./troubleshooting.md): symptoms, causes and fixes for the problems readers hit most.
 
 ## Charts
 
