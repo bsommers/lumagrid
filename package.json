@@ -3,6 +3,10 @@
   "version": "0.2.1",
   "description": "Layered React + TypeScript UI library for data visualization widgets",
   "type": "module",
+  "sideEffects": false,
+  "engines": {
+    "node": ">=20.19.0"
+  },
   "main": "./dist/cjs/index.js",
   "module": "./dist/esm/index.js",
   "types": "./dist/esm/index.d.ts",
@@ -49,6 +53,7 @@
     "CHANGELOG.md"
   ],
   "scripts": {
+    "prepublishOnly": "npm run typecheck && npm run lint && npm test && npm run build",
     "build": "tsc -p tsconfig.esm.json && npm run build:cjs",
     "build:esm": "tsc -p tsconfig.esm.json",
     "build:cjs": "tsc -p tsconfig.cjs.json && node scripts/write-cjs-package.mjs",

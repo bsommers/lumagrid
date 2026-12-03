@@ -96,7 +96,7 @@ export async function checkLive(base, { attempts = 5, delayMs = 10000 } = {}) {
     let status = 0;
     for (let i = 0; i < attempts; i += 1) {
       try {
-        status = (await fetch(url, { redirect: 'follow' })).status;
+        status = (await fetch(url, { redirect: 'follow', signal: AbortSignal.timeout(15000) })).status;
       } catch {
         status = 0;
       }
