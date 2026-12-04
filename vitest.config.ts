@@ -15,6 +15,7 @@ export default defineConfig({
       { find: /^lumagrid\/plugins$/, replacement: here('./src/plugins/index.ts') },
       { find: /^lumagrid\/r3f$/, replacement: here('./src/r3f/index.ts') },
       { find: /^lumagrid\/testing$/, replacement: here('./src/testing/index.ts') },
+      { find: /^lumagrid\/browser$/, replacement: here('./src/browser/index.ts') },
       { find: /^lumagrid$/, replacement: here('./src/index.ts') },
     ],
   },

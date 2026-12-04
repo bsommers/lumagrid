@@ -6,6 +6,7 @@ import * as plugins from '../plugins/index.js';
 import * as r3f from '../r3f/index.js';
 import * as theme from '../theme/index.js';
 import * as transforms from '../transforms/index.js';
+import * as browser from '../browser/index.js';
 import {
   nativeBarPlugin,
   nativeLinePlugin,
@@ -47,6 +48,7 @@ const expected: Record<string, [Record<string, unknown>, string[]]> = {
   ]],
   'lumagrid/theme': [theme, ['ThemeProvider', 'useTheme', 'lightTheme', 'darkTheme']],
   'lumagrid/transforms': [transforms, ['flatten', 'aggregate', 'pivot', 'groupBy', 'geoNormalize', 'toGraph', 'TransformPipeline']],
+  'lumagrid/browser': [browser, ['mountWidget']],
 };
 
 describe('entry-point barrels', () => {
